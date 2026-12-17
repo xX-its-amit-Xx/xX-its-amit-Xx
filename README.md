@@ -8,19 +8,31 @@ Computational biologist working the seams between bench biology, structural biop
 
 ---
 
-## What I'm building right now
+## Evols and Evals: what I work on now
 
-### 🧬 Single-cell & multi-omics pipelines
-- **[scRNA-Flow](https://github.com/xX-its-amit-Xx/scRNA-Flow)** — end-to-end scRNA-seq pipeline (Scanpy/AnnData): filtering, normalization, doublet detection, integration, clustering, marker gene analysis.
-- **[ATAC-QC](https://github.com/xX-its-amit-Xx/ATAC-QC)** — chromatin accessibility QC + peak analysis with TSS enrichment, fragment-size distributions, nucleosome banding diagnostics.
-- **[OmicsQC](https://github.com/xX-its-amit-Xx/OmicsQC)** — sequencing QC across bulk and single-cell modalities; detects low-quality cells, ambient RNA contamination, batch effects.
+**Evals:** does a score mean what it claims? I build small, runnable checks that find where a benchmark number stops telling the truth.
+**Evols:** what evolution has already tested, read as data: coevolving residues, mutation effects, the range of forms life has built.
 
-### 💊 ML for drug discovery
-- **[OpenADMET-PXR](https://github.com/xX-its-amit-Xx/OpenADMET-PXR)** — solo entry in the Hugging Face OpenADMET competition (top 100). 35+ modeling approaches for pEC50 prediction on Pregnane X Receptor, including ChemBERTa fine-tunes, ECFP+LightGBM, and hybrid transformer architectures fusing protein and compound embeddings. Currently exploring **activity-cliff-aware pretraining** to sensitize representations to small structural changes with large activity shifts.
-- **[ARES + BayesBio](https://github.com/xX-its-amit-Xx/ARES-BayesBio)** — Bayesian inference + ML pipelines for compound prioritization with calibrated uncertainty.
+### 📏 Evals
+- **[abstention-eval-check](https://github.com/xX-its-amit-Xx/abstention-eval-check)**: a system allowed to say "I don't know" can report almost any accuracy it likes. Which number should you ask for instead?
+- **[conformal-coverage-check](https://github.com/xX-its-amit-Xx/conformal-coverage-check)**: a 90% prediction interval falls to 79% coverage on unfamiliar chemistry, on all 10 seeds. Fixing it makes the intervals 50% wider.
+- **[solubility-split-check](https://github.com/xX-its-amit-Xx/solubility-split-check)**: how much of a solubility model's test score survives when test molecules have ring skeletons never seen in training.
+- **[mockcheck](https://github.com/xX-its-amit-Xx/mockcheck)**: a reproducible benchmark of taxonomic read classifiers on public mock microbial communities, with a [live dashboard](https://mockcheck.pages.dev).
+- **[be3d-vetting](https://github.com/xX-its-amit-Xx/be3d-vetting)**: an independent check of the Broad's BE3D base-editor screen tool on public screens it had never seen.
+- **[bio-rag-eval](https://github.com/xX-its-amit-Xx/bio-rag-eval)**: an evaluation harness for biomedical retrieval and agent systems, aimed at failures generic checks miss, such as real sources cited for claims they do not support.
+
+### 🧬 Evols
+- **[ProteinLM-Bench](https://github.com/xX-its-amit-Xx/ProteinLM-Bench)**: benchmarking protein language models on predicting what amino-acid substitutions do.
+- **[mfDCA_methods_reproduction](https://github.com/xX-its-amit-Xx/mfDCA_methods_reproduction)**: reproducing direct-coupling analysis, which finds residues that evolve together and so are likely in contact.
+- **[morpholib](https://github.com/xX-its-amit-Xx/morpholib)**: small reproductions of published models of biological form, from D'Arcy Thompson to present-day developmental and fossil data, with an evaluation layer.
+
+### 💊 Earlier: ML for drug discovery and omics
+- **[OpenADMET-pxr-challenge](https://github.com/xX-its-amit-Xx/OpenADMET-pxr-challenge)**: solo entry in the OpenADMET Pregnane X Receptor competition (top 100). 35+ modeling approaches, including ChemBERTa fine-tunes, ECFP+LightGBM and hybrid protein-compound transformers.
+- **[BayesBio](https://github.com/xX-its-amit-Xx/BayesBio)**: Bayesian parameter inference from noisy experimental data.
+- **[scRNA-flow](https://github.com/xX-its-amit-Xx/scRNA-flow)**, **[ATAC-QC](https://github.com/xX-its-amit-Xx/ATAC-QC)**, **[OmicsQC](https://github.com/xX-its-amit-Xx/OmicsQC)**: single-cell and sequencing QC pipelines.
 
 ### 🎮 Outside the lab
-- **[OrbitSwap](https://github.com/xX-its-amit-Xx/OrbitSwap)** *(Just Another Studios)* — gravity-puzzle game shipped on Android. Kotlin, original mechanic design.
+- **[OrbitSwap](https://just-another-studios.itch.io/orbitswap-demo)** *(Just Another Studios)*: a gravity-puzzle game. Play the demo in your browser on itch.io.
 
 ---
 
